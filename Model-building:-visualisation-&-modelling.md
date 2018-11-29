@@ -7,7 +7,7 @@
   - Similar threads can be found using Thread Features and Thread Projection views such as a **strong cluster** of threads.
   - Other views can be used to gain deeper understanding in order to **verify** and **find appropriate labels** for classes.
 - Send labelled data to the Modelling part to train a new model
- - Data format: array of threads with labels and a flag to receive recommended samples or not 
+  - Data format: array of threads with labels and a flag to receive recommended samples or not 
 ```
 { 
   data: [{ threadId, class }], 
