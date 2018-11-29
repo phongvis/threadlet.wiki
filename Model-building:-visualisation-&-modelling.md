@@ -7,17 +7,13 @@
   - Similar threads can be found using Thread Features and Thread Projection views such as a **strong cluster** of threads.
   - Other views can be used to gain deeper understanding in order to **verify** and **find appropriate labels** for classes.
 - Send labelled data to the Modelling part to train a new model
-  - Data format: array of threads with labels and a flag to receive recommended samples or not 
-```
-{ 
-  data: [{ threadId, classId }], 
-  getRecommendations: true/false
-}
-```
+  - End point of API: `127.0.0.1:5000/model?data=&rec=` 
+  - Data format: `data` is (a String representation of) an array of threads with labels `[{ threadId, classId }]` and `rec` is a flag (true/false) to receive recommended samples or not. 
 
 #### Modelling
 - Receive labelled data and train a new model. 
-- Then send back to the Visualisation classes for the entire dataset (**and any additional modelling information such as confidence?**), and recommended samples if asked
+- Then send back to the Visualisation classes for the entire dataset (**and any additional modelling information such as confidence?**), and recommended samples if asked.
+  - Data format: a String representation of the following `json` so that `JSON.parse()` will return a `json` object.
 ```
 { 
   data: [{ threadId, classId }], 
@@ -42,7 +38,7 @@
   - Data format: the same as in phase 1
 
 #### Visualisation
-This is exactly the same as phase 1
+This is exactly the same as phase 1.
 
 ### 3. Save the model and labels
 - How do the Visualisation and the Modelling know which data file to work on? The simplest solution is to always use the 1000 threads file.
@@ -53,4 +49,5 @@ This is exactly the same as phase 1
 - The Modelling saves:
   - the serialisation of the model
 - When to save? A button in the Visualisation to save on the Visualisation side and ask the Modelling to save as well. This will help the two parts sync.
+- End point of API: `127.0.0.1:5000/save`. No need to return anything.
 - When to load? Always load if the file exists. Assume there's a unique model (the same way as we assume there's a unique data file).
