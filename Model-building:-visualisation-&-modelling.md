@@ -1,7 +1,7 @@
 *This is to summarise the steps to train the model, as well as the interaction and data transfer between the visualisation and modelling.*
 
 ### 1. Create an initial model
-#### Visualisation
+#### 1.1 Visualisation
 - Create new classes.
 - Assign classes to a small set of threads. 
   - Similar threads can be found using Thread Features and Thread Projection views such as a **strong cluster** of threads.
@@ -10,7 +10,7 @@
   - End point of API: `127.0.0.1:5000/model?data=&rec=` 
   - Data format: `data` is (a String representation of) an array of threads with labels `[{ threadId, classId }]` and `rec` is a flag (true/false) to receive recommended samples or not. 
 
-#### Modelling
+#### 1.2 Modelling
 - Receive labelled data and train a new model. 
 - Then send back to the Visualisation classes for the entire dataset (**and any additional modelling information such as confidence?**), and recommended samples if asked.
   - Data format: a String representation of the following `json` so that `JSON.parse()` will return a `json` object.
@@ -21,24 +21,24 @@
 }
 ```
 
-#### Visualisation
+#### 1.3 Visualisation
 - Display classes of the entire dataset together with any additional modelling information
 - Display recommended samples if any
 
 ### 2. Update model with new user-assigned labels
-#### Visualisation
+#### 2.1 Visualisation
 - Relabel the recommended samples or user-chosen threads
 - Send updated labelled data (**only the ones get changed?**) to the Modelling part to update the model
-  - Data format: the same as in phase 1
+  - Data format: the same as in Phase 1.1.
 - **Is it possible to create new classes at this stage?**
 
-#### Modelling
+#### 2.2 Modelling
 - Use the updated labels to update the model
 - The same as in phase 1, return classes for the entire dataset (**actually it's better to return only those changed?**) and new recommended samples if asked
-  - Data format: the same as in phase 1
+  - Data format: the same as in Phase 1.2.
 
-#### Visualisation
-This is exactly the same as phase 1.
+#### 2.3 Visualisation
+This is exactly the same as in Phase 1.3.
 
 ### 3. Save the model and labels
 - How do the Visualisation and the Modelling know which data file to work on? The simplest solution is to always use the 1000 threads file.
