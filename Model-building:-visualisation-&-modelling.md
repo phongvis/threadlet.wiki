@@ -1,0 +1,45 @@
+*This is to summarise the steps to train the model, as well as the interaction and data transfer between the visualisation and modelling.*
+
+### 1. Create an initial model
+#### Interface
+- Create new classes.
+- Assign classes to a small set of threads. 
+  - Similar threads can be found using Thread Features and Thread Projection views such as a **strong cluster** of threads.
+  - Other views can be used to gain deeper understanding in order to **verify** and **find appropriate labels** for classes.
+- Send labelled data to the Modelling part to train a new model
+ - Data format: array of threads with labels and a flag to receive recommended samples or not 
+```
+{ 
+  data: [{ threadId, class }], 
+  getRecommendations: true/false
+}
+```
+
+#### Modelling
+- Receive labelled data and train a new model. 
+- Then send back to the interface classes for the entire dataset (**and any additional modelling information such as confidence?**), and recommended samples if asked
+```
+{ 
+  data: [{ threadId, class }], 
+  samples: [threadId]
+}
+```
+
+#### Interface
+- Display classes of the entire dataset together with any additional modelling information
+- Display recommended samples if any
+
+### 2. Update model with new user-assigned labels
+#### Interface
+- Relabel the recommended samples or user-chosen threads
+- Send updated labelled data (**only the ones get changed?**) to the Modelling part to update the model
+  - Data format: the same as in phase 1
+- **Is it possible to create new classes at this stage?**
+
+#### Modelling
+- Use the updated labels to update the model
+- The same as in phase 1, return classes for the entire dataset (**actually it's better to return only those changed?**) and new recommended samples if asked
+  - Data format: the same as in phase 1
+
+#### Interface
+This is exactly the same as phase 1
