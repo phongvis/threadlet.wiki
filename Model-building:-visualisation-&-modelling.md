@@ -8,7 +8,7 @@
   - Other views can be used to gain deeper understanding in order to **verify** and **find appropriate labels** for classes.
 - Send labelled data to the Modelling part to train a new model
   - End point of API: `127.0.0.1:5000/model?data=&rec=` 
-  - Data format: `data` is (a String representation of) an array of threads with labels `[{ threadId, classId }]` and `rec` is a flag (true/false) to receive recommended samples or not. 
+  - Data format: `data` is (a String representation of) a mapping threads to labels `{ threadId: classId }` and `rec` is a flag (true/false) to receive recommended samples or not. 
 
 #### 1.2 Modelling
 - Receive labelled data and train a new model. 
@@ -43,8 +43,8 @@ This is exactly the same as in Phase 1.3.
 ### 3. Save the model and labels
 - How do the Visualisation and the Modelling know which data file to work on? The simplest solution is to always use the 1000 threads file.
 - The Visualisation saves:
-  - [{ classId, classLabel }]
-  - threadId, classId for the entire dataset
+  - { classId: classLabel }
+  - { threadId: classId } for the entire dataset
   - [threadId] of recommended samples
 - The Modelling saves:
   - the serialisation of the model
