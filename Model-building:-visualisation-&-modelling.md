@@ -43,9 +43,9 @@ This is exactly the same as in Phase 1.3.
 ### 3. Save the model and labels
 - How do the Visualisation and the Modelling know which data file to work on? The simplest solution is to always use the 1000 threads file.
 - The Visualisation saves:
-  - { classId: classLabel }
-  - { threadId: classId } for the entire dataset
-  - [threadId] of recommended samples
+  - `{ classId: classLabel }`
+  - `{ threadId: classId }` for the entire dataset
+  - `[threadId]` of recommended samples
 - The Modelling saves:
   - the serialisation of the model
 - When to save? A button in the Visualisation to save on the Visualisation side and ask the Modelling to save as well. This will help the two parts sync.
