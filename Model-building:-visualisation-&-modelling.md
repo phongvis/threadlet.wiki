@@ -40,14 +40,21 @@
 #### 2.3 Visualisation
 This is exactly the same as in Phase 1.3.
 
-### 3. Save the model and labels
-- How do the Visualisation and the Modelling know which data file to work on? The simplest solution is to always use the 1000 threads file.
+### 3. Model new/save/load workflow
+- How do the Visualisation and the Modelling know which data file to work on? 
+  - Both use hard coded data file, say always use the 1000 threads file.
+- Initially
+  - No model is loaded by default (neither visualisation or modelling)
+  - Need to click on **New** to create a new model (or new project, this has nothing to do with the active learning model yet). The user will be prompted to enter a name. This name will be used to save the model, both visualisation and modelling.
+- When to save? 
+  - A button **Save** to save on the Visualisation side.
+  - A request `127.0.0.1:5000/save?name=` will be sent to the Modelling with the entered name to ask the Modelling to save the model using the same name.
 - The Visualisation saves:
   - `{ classId: classLabel }`
   - `{ threadId: classId }` for the entire dataset
   - `[threadId]` of recommended samples
 - The Modelling saves:
   - the serialisation of the model
-- When to save? A button in the Visualisation to save on the Visualisation side and ask the Modelling to save as well. This will help the two parts sync.
-- End point of API: `127.0.0.1:5000/save`. No need to return anything.
-- When to load? Always load if the file exists. Assume there's a unique model (the same way as we assume there's a unique data file).
+- When to load? 
+  - A button **Load** to load on the Visualisation side.
+  - A request `127.0.0.1:5000/load?name=` will be sent to the Modelling to ask the Modelling to load the corresponding model.
