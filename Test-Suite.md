@@ -36,9 +36,18 @@ Successful in selecting & brushing of threads. The user will be able to see the 
 
 ## Thread Overview
 
-- **Description:**
+- **Description:** A user must be able to successfully select a thread they are interested in and compare against other threads (based on the threads selected from the "Thread Features". 
+
+**[TF1]** For each feature, threads are shown in a scatter plot with the horizontal axis representing time and the vertical axis representing feature value. 
+
+**[TF2]** Feature scatter plots are stacked together, sharing the horizontal time axis. 
+
+**[TF3]** Brushing threads in a feature scatter plot: brushed threads are highlighted in all scatter plots and in the Feature Projection view. 
 
 - **Test Steps:**
+1. Each vertical rectangular block is a thread. 
+1.
+1.
 
 - **Expected Result:**
 
