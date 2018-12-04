@@ -50,7 +50,7 @@ This is exactly the same as in Phase 1.3.
   - A button **Save** to save on the Visualisation side.
   - A request `127.0.0.1:5000/save?name=` will be sent to the Modelling with the entered name to ask the Modelling to save the model using the same name.
 - The Visualisation saves:
-  - `{ classId: classLabel }`
+  - `[{ classId, classLabel }]`
   - `{ threadId: classId }` for the entire dataset
   - `[threadId]` of recommended samples
 - The Modelling saves:
