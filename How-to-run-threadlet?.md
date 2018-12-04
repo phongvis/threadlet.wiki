@@ -1,4 +1,4 @@
-Two separate servers need to be started.
+Two separate servers need to be started (in two different terminals).
 1. Start a `flask` server for modelling in the server. 
   - Open the terminal at the main code folder, execute the script: `./flask.sh`. 
   - You may want to grant execute permission to the file first: `chmod +x flask.sh`.
