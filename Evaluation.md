@@ -1,16 +1,16 @@
 # TASKS
 
-**T1 Selecting and Interpreting threads from different perspectives. **
+**T1 Selecting and Interpreting threads from different perspectives**
 
 * Select threads of high engagement and interpret with other thread features
 * Select threads for the October period and interpret the thread features
 
-**T2 Facilitating visual thread comparisons. **
+**T2 Facilitating visual thread comparisons**
 
 * Identify individuals who are part of all the threads selected from the T1
 * Identify individuals who have been highly active (sending & receiving messages) in the threads selected from the T1
 
-**T3 Identifying activities in a thread.**
+**T3 Identifying activities in a thread**
 
 * Identify individuals who are constantly excluded from the messages in a thread.
 * Identify individuals who are passive in a thread
@@ -20,7 +20,7 @@
 * Did you find anything important and relevant?
 * Did you find anything interesting?
 
-**T5 Flexible data labelling of threads and marking instances. **
+**T5 Flexible data labelling of threads and marking instances**
 
 * What are the different types/classes of E-mail communication identified?
 * What happened when multiple types of threads were marked?
