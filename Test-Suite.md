@@ -93,8 +93,8 @@
 * Save and Update buttons are enabled.
 * Classes are shown
 * Feature Projection and Thread Features views are updated with:
-* * Colour showing classes
-* * Recommended samples are marked
+  * Colour showing classes
+  * Recommended samples are marked
 
 [L4 - New Class] Click New Class: a dialog shows up to prompt for a display name. After entering a name, a label is displayed.
 
