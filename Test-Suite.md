@@ -71,6 +71,8 @@
 
 **[M1]** Update from the Thread Messages: the selected message from the THREAD MESSAGE will be displayed.
 
+**[M2]** The message box will have the sender, timestamp, the subject header and the body of the email. 
+
 
 ## Feature Projection
 
