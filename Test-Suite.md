@@ -76,34 +76,7 @@
 
 **[FP1]**
 
-## Labelling
-**[L1 - Startup]** After starting, there should be nothing displayed because no model is loaded. Save and Update buttons are disabled because these features require a model name.
 
-**[L2 - New Model]** Click New: a dialog shows up to prompt for a model name. After entering a name:
-- The entered name is displayed on the left of the New button.
-- Save and Update buttons are enabled.
 
-**[L3 - Load Model]** Click Load: a dialog shows up to choose a saved model. After choosing a model:
-- The filename is shown as the model name on the left of the New button.
-- Save and Update buttons are enabled.
-- Classes are shown
-- Feature Projection and Thread Features views are updated with:
-  - Colour showing classes
-  - Recommended samples are marked
 
-**[L4 - New Class]** Click New Class: a dialog shows up to prompt for a display name. After entering a name, a label is displayed.
-
-**[L5 - Edit Class]** Classes can be edited if the Edit Class checkbox is checked.
-
-**[L6 - Assign Class]** Brush threads then click on a class to assign. 
-- Threads are colour coded in Feature Projection view.
-- If threads are marked as recommendation, remove the marks.
-
-**[L7 - Update Model]** Click Update to send user-assigned labels to the modelling part. 
-- The Feature Projection view should be updated with new classes. 
-- If Recommended Samples is checked, the modelling return samples for further labelling. They are displayed with crosses in the Feature Projection view.
-
-**[L8 - Save Model]** Click Save to save the current model. Make sure the model can be reloaded.
-
-**[L9 - Combined Test]** Perform random combination of actions (New, Load, Save, Update, etc), repeat actions (e.g., load models several times). Make sure things go as expected.
 
