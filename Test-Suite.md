@@ -83,7 +83,7 @@
 - The entered name is displayed on the left of the New button.
 - Save and Update buttons are enabled.
 
-**[L3 - Load Model Startup]** After starting, click Load: a dialog shows up to choose a saved model. After choosing a model:
+**[L3 - Load Model]** Click Load: a dialog shows up to choose a saved model. After choosing a model:
 - The filename is shown as the model name on the left of the New button.
 - Save and Update buttons are enabled.
 - Classes are shown
@@ -91,11 +91,13 @@
   - Colour showing classes
   - Recommended samples are marked
 
-**[L4 - Load Model Override]** The same as **L3** but do some labelling first then load a model.
+**[L4 - New Class]** Click New Class: a dialog shows up to prompt for a display name. After entering a name, a label is displayed.
 
-**[L5 - New Class]** Click New Class: a dialog shows up to prompt for a display name. After entering a name, a label is displayed.
+**[L5 - Edit Class]** Classes can be edited if the Edit Class checkbox is checked.
 
-**[L6 - Edit Class]** Classes can be edited if the Edit Class checkbox is checked.
+**[L6 - Assign Class]** Brush threads then click on a class to assign. 
+- Threads are colour coded in Feature Projection view.
+- If threads are marked as recommendation, remove the marks.
 
 **[L7 - Update Model]** Click Update to send user-assigned labels to the modelling part. 
 - The Feature Projection view should be updated with new classes. 
@@ -103,5 +105,5 @@
 
 **[L8 - Save Model]** Click Save to save the current model. Make sure the model can be reloaded.
 
-**[L9 - Combined Test]** Perform random combination of actions (New, Load, Save, Update, etc), make sure things go as expected.
+**[L9 - Combined Test]** Perform random combination of actions (New, Load, Save, Update, etc), repeat actions (e.g., load models several times). Make sure things go as expected.
 
