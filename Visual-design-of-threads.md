@@ -4,7 +4,7 @@
 These two views share the same design: scatter plot with circles showing threads (axes mapped to different attributes). The visual encodings in both views are consistent.
 - Normal state: no border, semi-transparent black fill
   - Class encoding: change black to a different hue for the class
-  - Recommendation encoding: add a cross to the circle with the same colour as the circle border
+  - Recommendation encoding: add a cross to the circle
 - Brushing state: 1px orange border
 - Hovering state: 2px orange border
 - Selecting state: 3px orange border + enlarge circle
