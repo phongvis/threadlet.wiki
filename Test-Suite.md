@@ -67,12 +67,6 @@
 **[TM10]** Individuals Full Information: when mouse-overed the short names, the complete email ID with the domain name will be displayed. 
 
 
-## Messages
-
-**[M1]** Update from the Thread Messages: the selected message from the THREAD MESSAGE will be displayed.
-
-**[M2]** The message box will have the sender, timestamp, the subject header and the body of the email. 
-
 
 ## Feature Projection
 
@@ -82,14 +76,14 @@
 
 ## Labelling
 
-[L1 - Startup] After starting, there should be nothing displayed because no model is loaded. Save and Update buttons are disabled because these features require a model name.
+**[L1]** Startup: After starting, there should be nothing displayed because no model is loaded. Save and Update buttons are disabled because these features require a model name.
 
-[L2 - New Model] Click New: a dialog shows up to prompt for a model name. After entering a name:
+**[L2]** New Model: Click "New", a dialog shows up to prompt for a model name. After entering a name:
 
 * The entered name is displayed on the left of the New button.
 * Save and Update buttons are enabled.
 
-[L3 - Load Model] Click Load: a dialog shows up to choose a saved model. After choosing a model:
+**[L3]** Load Model: Click "Load", a dialog shows up to choose a saved model. After choosing a model:
 
 * The filename is shown as the model name on the left of the New button.
 * Save and Update buttons are enabled.
@@ -98,22 +92,28 @@
   * Colour showing classes
   * Recommended samples are marked
 
-[L4 - New Class] Click New Class: a dialog shows up to prompt for a display name. After entering a name, a label is displayed.
+**[L4]** New Class: Click "New Class", a dialog shows up to prompt for a display name. After entering a name, a label is displayed.
 
-[L5 - Edit Class] Classes can be edited if the Edit Class checkbox is checked.
+**[L5]** Edit Class: Classes can be edited if the Edit Class checkbox is checked.
 
-[L6 - Assign Class] Brush threads then click on a class to assign.
+**[L6]** Assign Class: Brush threads then click on a class to assign.
 
 * Threads are colour coded in Feature Projection view.
 * If threads are marked as a recommendation, remove the marks.
 
-[L7 - Update Model] Click Update to send user-assigned labels to the modelling part.
+**[L7]** Update Model: Click Update to send user-assigned labels to the modelling part.
 
 * The Feature Projection view should be updated with new classes.
 * If Recommended Samples is checked, the modelling return samples for further labelling. They are displayed with crosses in the Feature Projection view.
 
-[L8 - Save Model] Click Save to save the current model. Make sure the model can be reloaded.
+**[L8]** Save Model: Click Save to save the current model. Make sure the model can be reloaded.
 
-[L9 - Combined Test] Perform a random combination of actions (New, Load, Save, Update, etc), repeat actions (e.g., load models several times). Make sure things go as expected.
+**[L9]** Combined Test: Perform a random combination of actions (New, Load, Save, Update, etc), repeat actions (e.g., load models several times). Make sure things go as expected.
 
 
+
+## Messages
+
+**[M1]** Update from the Thread Messages: the selected message from the THREAD MESSAGE will be displayed.
+
+**[M2]** The message box will have the sender, timestamp, the subject header and the body of the email. 
