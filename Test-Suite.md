@@ -70,8 +70,19 @@
 
 ## Feature Projection
 
-**[FP1]**
+**[FP1]** Selecting threads: in a feature projection, select a single thread or a group of threads based on the particular cluster or based on the selected threads in the feature value or based on the time-period. The selection can be either in the horizontal or vertical axis. The selected threads will be highlighted in orange and this can be brushed across horizontal or vertical. 
 
+**[FP2]** Hovering and single-clicking: a single thread can be hovered or clicked from the selected highlighted threads and each of the threads can be investigated individually. Single thread selected (hovered/selected) will be highlighted in red.
+
+**[FP3]** Linking and Brushing threads: brushed threads are highlighted in the THREAD FEATURES and THREADS OVERVIEW. The selected threads can be clicked and dragged across the horizontal or vertical direction. Interactive changes made in one visualisation are automatically reflected in the other visualisations. 
+
+**[FP4]** Highlighting and selection across multiple views (visualisations): when the threads are selected, either based on the feature value or time-period, this will reflect in all the thread feature views that are stacked together. 
+
+**[FP5]** Highlighting and details on demand (mouseover): the same single thread will show all the information of the temporal period and the values of the features. 
+
+**[FP6]** Multiple selections: Can we do multiple selections in each of the features (using AND/OR Operations)?
+
+**[FP7]** Highlighting thread in the Thread Overview: a thread selected in the FEATURE PROJECTION view can be highlighted in the THREAD OVERVIEW as well.
 
 
 ## Labelling
