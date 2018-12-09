@@ -2,7 +2,7 @@
 
 ### Thread Features & Thread Projection
 These two views share the same design: scatter plot with circles showing threads (axes mapped to different attributes). The visual encodings in both views are consistent.
-- Normal state: semi-transparent black, both fill and border
+- Normal state: no border, semi-transparent black fill
   - Class encoding: change black to a different hue for the class
   - Recommendation encoding: add a cross to the circle with the same colour as the circle border
 - Brushing state: 1px orange border
