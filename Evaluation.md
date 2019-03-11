@@ -18,4 +18,4 @@ Similar to Participant 1 but change the data to the second subset.
 Evaluate the validity of one of the two models built above, say model from Participant 1. Make sure the data for collecting ground truth comes from a different subset, which is `data/threads-300-set2_features.json`.
 - In `demo/evaluation/index.js`, set `modelFilePath` to the `.json` model that Participant 1 saved (could be in Downloads folder).
 - In the same file, set `dataFilePath` to `data/threads-300-set2_features.json`.
-- Remember to click **Submit** to save the labelled datasets.
+- Remember to click **Submit** to save the threads that are labelled. Note that you can submit at any time; do not need to label all of the threads.
