@@ -1,4 +1,4 @@
-*This is to remind what configuration needs to be changed for the user study.*
+*This is to remind what configuration needs to be changed for the user study. Visit [this wiki](https://github.com/phongvis/threadlet/wiki/How-to-run-threadlet%3F) for how to run threadlet.*
 
 # Study 1: Model building
 Threadlet interface: `http://localhost:8080/demo/threadall/`.
