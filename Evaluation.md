@@ -1,39 +1,21 @@
-# TASKS
+*This is to remind what configuration needs to be changed for the user study.*
 
-**T1 Selecting and Interpreting threads from different perspectives**
+# Study 1: Model building
+Ask two participants to build models with two different but comparable data subsets namely `data/threads-300-set1_features.json` and `threads-300-set2_features.json`. Do the following step for each participant.
 
-* Select threads of high engagement and interpret with other thread features
-* Select threads for the October period and interpret the thread features
+## Participant 1
+- Change in the interface. In `demo/threadall/index.js`, set the value of `dataFilePath` to `../../data/threads-300-set1_features.json`.
+- Change in the modelling. In `app.py`, the `main()` function, set `filename` to `data/threads-300-set1_features.json`.
+- Remember to **Save** the model.
 
-**T2 Facilitating visual thread comparisons**
+## Participant 2
+Similar to Participant 1 but change the data to the second subset.
+- Change in the interface. In `demo/threadall/index.js`, set the value of `dataFilePath` to `../../data/threads-300-set2_features.json`.
+- Change in the modelling. In `app.py`, the `main()` function, set `filename` to `data/threads-300-set2_features.json`.
+- Remember to **Save** the model.
 
-* Identify individuals who are part of all the threads selected from the T1
-* Identify individuals who have been highly active (sending & receiving messages) in the threads selected from the T1
-
-**T3 Identifying activities in a thread**
-
-* Identify individuals who are constantly excluded from the messages in a thread.
-* Identify individuals who are passive in a thread
-
-**T4 Exploring & Navigating threads**
-
-* Did you find anything important and relevant?
-* Did you find anything interesting?
-
-**T5 Flexible data labelling of threads and marking instances**
-
-* What are the different types/classes of E-mail communication identified?
-* What happened when multiple types of threads were marked?
-
-
-# Qualitative 
-
-1. Which tasks did you find easy to carry out?
-1. Which tasks did you find difficult to carry out?
-1. Which features in the software did you find easy to use?
-1. Which features in the software did you find difficult to use?
-1. Do you feel that the software is missing any features beyond those described in the introduction?
-1. Did you gain any insights about thread analysis using the software that would be difficult to achieve using your current approach? What were they?
-1. Overall, how useful did you find the software?
-1. Hypothetically, would you consider using out tool for analysing your organisation’s Email data?
-
+# Study 2: Model validation
+Evaluate the validity of one of the two models built above, say model from Participant 1. Make sure the data for collecting ground truth comes from a different subset, which is `data/threads-300-set2_features.json`.
+- In `demo/evaluation/index.js`, set `modelFilePath` to the `.json` model that Participant 1 saved (could be in Downloads folder).
+- In the same file, set `dataFilePath` to `data/threads-300-set2_features.json`.
+- Remember to click **Submit** to save the labelled datasets.
