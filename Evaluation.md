@@ -1,6 +1,8 @@
 *This is to remind what configuration needs to be changed for the user study.*
 
 # Study 1: Model building
+Threadlet interface: `http://localhost:8080/demo/threadall/`.
+
 Ask two participants to build models with two different but comparable data subsets namely `data/threads-300-set1_features.json` and `threads-300-set2_features.json`. Do the following step for each participant.
 
 ## Participant 1
@@ -15,6 +17,8 @@ Similar to Participant 1 but change the data to the second subset.
 - Remember to **Save** the model.
 
 # Study 2: Model validation
+Evaluation interface: `http://localhost:8080/demo/evaluation/`
+
 Evaluate the validity of one of the two models built above, say model from Participant 1. Make sure the data for collecting ground truth comes from a different subset, which is `data/threads-300-set2_features.json`.
 - In `demo/evaluation/index.js`, set `modelFilePath` to the `.json` model that Participant 1 saved (could be in Downloads folder).
 - In the same file, set `dataFilePath` to `data/threads-300-set2_features.json`.
